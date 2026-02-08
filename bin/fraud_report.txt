@@ -1,0 +1,7 @@
+Fraud Detection Report
+=====================
+Total Transactions: 0
+Flagged Transactions: 0
+Fraud Percentage: NaN%
+
+Flagged Transactions Details:
